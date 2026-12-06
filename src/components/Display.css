@@ -1,0 +1,20 @@
+.display{
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: right;
+    margin-bottom: 15px;
+}
+
+.history{
+    font-size: 16px;
+    min-height: 22px;
+    color: #ccc;
+}
+
+.main-value{
+    font-size: 32px;
+    font-weight: bold;
+    min-height: 40px;
+}
